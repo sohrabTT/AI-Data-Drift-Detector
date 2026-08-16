@@ -1,0 +1,7 @@
+{
+  "name": "AI Data Drift Detector",
+  "description": "سیستم پایش و تحلیل تخصصی Data Drift، تغییر توزیع ویژگی‌ها و سلامت داده‌های یادگیری ماشین در محیط عملیاتی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
